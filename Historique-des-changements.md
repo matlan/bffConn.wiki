@@ -1,0 +1,3 @@
+### Version 0.21<br>
+* Ajout du shift-enter pour sauter une ligne dans la boîte de saisie de texte sans envoyer le message.  À cause d'un bug dans la librairie utilisée ou dans chrome (indéterminé pour le moment), ceci ne fonctionne que dans Firefox ou Chrome antérieur à 18.xx.xx<br>
+* Ajout d'une détection de défilement manuel dans la boîte de messages, pour faciliter la lecture des messages plus anciens.  Si vous positionnez le curseur (scrollbar) ailleurs que complètement au bas, le défilement automatique est mis hors service même si de nouveaux messages arrivent: votre position demeurera inchangée. Pour remettre le défilement automatique en service, repositionnez le curseur complètement au bas de la fenêtre, sur le plus récent message.
