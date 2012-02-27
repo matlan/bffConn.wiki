@@ -1,5 +1,9 @@
 ### Version 0.22<br>
-* Implantation d'une classe de gestion des usagers. Pour l'instant sa fonction se limite
+* Implantation d'une classe de gestion des usagers. Ceci permet une gestion plus efficace de la présence des usagers en offrant un comparatif avec l'intération précédente. La boîte des usagers présents n'est donc rafraîchie qu'au besoin plutôt qu'inconditionnellement, évitant des flickers désagréables.
+* Utilisation de la librairie jSoup pour filter le HTML entrant.  Seuls les tags de formattage seront acceptés, ce qui devrait être plus sécuritaire.
+* Ajout du numéro de version dans l'en-tête, qui est également un lien vers cette page d'historique
+* Ajout d'un parser de liens. Si un lien est inséré dans un message, il sera automatiquement remplacé vers un "lien" cliquable.
+* Ajout d'un parser de liens vers images. Si un lien vers un jpg, png ou gif est inséré dans un message, l'image correspondante sera automatiquement affichée. La taille verticale de l'image est présentement fixée à 200 pixels.
 
 ### Version 0.21<br>
 * Ajout du shift-enter pour sauter une ligne dans la boîte de saisie de texte sans envoyer le message.  <br>
