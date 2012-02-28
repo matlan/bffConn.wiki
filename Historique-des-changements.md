@@ -1,3 +1,9 @@
+### Version 0.24<br>
+* Timeout des sessions à 7 jours.
+* Click sur avatars dans la fenêtre des usagers actifs et dans les messages insère automatiquement @Nick dans la boîte de saisie de texte. Ceci remplace le "reply".
+* Élargi légèrement les tiles dans la fenêtre des usagers actifs pour que "Francois" puisse être affiché. Utiliser une fonte plus petite a été essayé mais ce n'était pas très élégant. 
+* Changé le mode d'opération du @Nick: si placé au début du message, il sera automatiquement mis en gras et suivi d'un > et le message sera affiché d'une couleur différente pour le destinataire.  Si placé au milieu du message, le @Nick apparaîtra tel quel mais la couleur sera quand même différente pour le destinataire.
+
 ### Version 0.23<br>
 * Détection du destinataire d'un message particulier identifié par @Nick en début de message.  Le nick du destinataire sera affiché en gras et la boîte de message sera d'une couleur distinctive (pour le destinataire seulement).
 * Éliminé certains champs désuets de la barre d'info des messages.
