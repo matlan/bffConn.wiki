@@ -1,3 +1,7 @@
+### Version 0.23<br>
+* Détection du destinataire d'un message particulier identifié par @Nick en début de message.  Le nick du destinataire sera affiché en gras et la boîte de message sera d'une couleur distinctive (pour le destinataire seulement).
+* Éliminé certains champs désuets de la barre d'info des messages.
+
 ### Version 0.22<br>
 * Implantation d'une classe de gestion des usagers. Ceci permet une gestion plus efficace de la présence des usagers en offrant un comparatif avec l'intération précédente. La boîte des usagers présents n'est donc rafraîchie qu'au besoin plutôt qu'inconditionnellement, évitant des flickers désagréables.
 * Utilisation de la librairie jSoup pour filter le HTML entrant.  Seuls les tags de formattage seront acceptés, ce qui devrait être plus sécuritaire.
