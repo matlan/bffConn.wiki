@@ -1,3 +1,7 @@
+### Version 0.25<br>
+* Support pour multiples @Nick en début de message.  Ils seront tous mis en gras et séparés par des virgules.  La fin du bloc de destinataires sera marquée par un >.
+* Ajout d'un paramètre dans les URLs des liens auto-générés pour les ouvrir dans une nouvelle fenêtre plutôt que la courante, ou nouvel onglet lorsque supporté. Le lien vers l'historique des changements bénéficiera aussi de ce changement (ticket #26).
+
 ### Version 0.24<br>
 * Timeout des sessions à 7 jours.
 * Click sur avatars dans la fenêtre des usagers actifs et dans les messages insère automatiquement @Nick dans la boîte de saisie de texte. Ceci remplace le "reply".
