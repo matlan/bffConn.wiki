@@ -1,3 +1,6 @@
+### Version 0.26<br>
+* Ajouté un bouton pour changer la localisation. Si vous changez d'idée, Escape pour refermer sans modifier. Pour le moment, la localisation est appliquée mais pas sauvegardée.  Ceci sera fait quand le gestionnaire de cookies sera implanté.
+
 ### Version 0.25<br>
 * Implantation de la déconnexion: le bouton mettra fin à la session localement et informera également le serveur que cette session n'est plus valide. L'application retournera à la boîte d'ouverture de session.
 * Implantation d'un indicateur de localisation: il est maintenant possible (mais optionel) d'indiquer l'endroit d'où on se connecte lors de l'ouverture de la session.  Si fournie, cette information sera présentée dans la barre de status des messages envoyés subséquemment. Il n'y a pour le moment pas de moyen de changer la localisation autrement qu'en se déconnectant/reconnectant mais c'est prévu.
