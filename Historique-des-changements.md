@@ -1,5 +1,6 @@
 ### Version 0.26<br>
-* Ajouté un bouton pour changer la localisation. Si vous changez d'idée, Escape pour refermer sans modifier. Pour le moment, la localisation est appliquée mais pas sauvegardée.  Ceci sera fait quand le gestionnaire de cookies sera implanté.
+* Ajouté un bouton pour changer la localisation. Si vous changez d'idée, Escape pour refermer sans modifier. Pour le moment, la localisation est appliquée mais pas sauvegardée.  Ceci sera fait quand le gestionnaire de cookies sera implanté. 
+* Ajouté raccourcis globaux pour localisation (CTRL-L) et déconnexion (CTRL-D)
 
 ### Version 0.25<br>
 * Implantation de la déconnexion: le bouton mettra fin à la session localement et informera également le serveur que cette session n'est plus valide. L'application retournera à la boîte d'ouverture de session.
