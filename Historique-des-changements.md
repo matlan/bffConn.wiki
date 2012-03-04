@@ -1,3 +1,8 @@
+### Version 0.27<br>
+* Introduction de la page de statistiques (Ctrl-S).  Vous pouvez trier les entrées en cliquant sur l'en-tête de la table, et mouvoir le curseur au-dessus du graphe pour afficher les pourcentages de chaque usager.
+* Introduction du mode Octo (Ctrl-O)
+* Ajout du thème Graphite et quelques retouches cosmétiques mineures.
+
 ### Version 0.26<br>
 * Ajouté un bouton pour changer la localisation. Si vous changez d'idée, Escape pour refermer sans modifier. Pour le moment, la localisation est appliquée mais pas sauvegardée.  Ceci sera fait quand le gestionnaire de cookies sera implanté. 
 * Ajouté raccourcis globaux pour localisation (CTRL-L) et déconnexion (CTRL-D)
