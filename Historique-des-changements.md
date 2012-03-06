@@ -3,7 +3,7 @@
 * Introduction d'un mode de téléchargement des messages plus anciens que ceux affichés (rendu possible par changements pour #7). Lorsque la barre de défilement est placée complètement au haut de la vue des messages, les 50 messages précédant le premier affiché sont téléchargés du serveur et ajoutés à la vue. Pour plus de convivialité, la position de la vue sera automatiquement déplacée vers le dernier message affiché avant le téléchargement.  
 * Réduit le nombre de messages téléchargés lors du démarrage de l'application de 200 à 100 messages, réduisant la latence initiale.
 * Ajouté une boîte d'information des opérations en cours, pour les opérations longues. Pour le moment, seul un message de téléchargement sera affiché, indiquant la plage de messages traîtés.
-* Augmenté l'espace de remplissage autour du graphe de la vue des statistiques pour éviter le _clipping_ du graphe lors du survol.
+* Augmenté l'espace de remplissage autour du graphe de la vue des statistiques pour éviter le _clipping_ du graphe lors du survol (Ticket #29)
 * Ajouté des petites lumières de 1W derrière les icones d'en-tête pour égayer le survol.
 
 ### Version 0.27<br>
