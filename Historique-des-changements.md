@@ -1,7 +1,7 @@
 ### Version 0.29<br>
 * Implantation de la gestion de versions de DB, ce qui permettra de détecter et localiser les changements à des messages existants plutôt que seulement la présence de nouveaux messages. Ce changement de mode de fonctionnement permettra l'implantation de fonctionnalités telles que la suppressions et l'édition des messages, l'ajout d'attributs (stars), et un meilleur mécanisme de polling.
 * Introduction d'une barre d'icones dans la zone de status des messages. La fonctionnalité "Étoiler" n'est pas encore implantée: utilisez l'icone à vos risques. 
-* Introduction de la fonction de suppression des messages. Tout message supprimé sera marqué comme tel dans la base de données et disparaîtra de la vue des messages de tous les usagers.
+* Introduction de la fonction de suppression des messages. Tout message supprimé sera marqué comme tel dans la base de données et disparaîtra de la vue des messages de tous les usagers. À noter que vous ne pouvez effacer que les messages dont vous êtes l'auteur. (validé côté client seulement pour le moment).
 * Correction de la fonction de saut de ligne à la saisie du texte (shift-enter) qui avait été brisée.
 
 ### Version 0.28<br>
