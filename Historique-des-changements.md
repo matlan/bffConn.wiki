@@ -1,3 +1,7 @@
+### Version 0.30<br>
+* Ajouté les messages effacés par usager au dialogue de statistiques.
+* Correction pour les images et URLs qui n'étaient pas bien détectés dans certains cas, dont messages multi-lignes.
+
 ### Version 0.29<br>
 * Implantation de la gestion de versions de DB, ce qui permettra de détecter et localiser les changements à des messages existants plutôt que seulement la présence de nouveaux messages. Ce changement de mode de fonctionnement permettra l'implantation de fonctionnalités telles que la suppressions et l'édition des messages, l'ajout d'attributs (stars), et un meilleur mécanisme de polling.
 * Introduction d'une barre d'icones dans la zone de status des messages. La fonctionnalité "Étoiler" n'est pas encore implantée: utilisez l'icone à vos risques. 
