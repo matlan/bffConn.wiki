@@ -1,4 +1,6 @@
 ### Version 0.30<br>
+* Introduction du système de _starring_! Cliquez sur l'étoile pour ajouter votre vote à un message, cliquez à nouveau pour le retirer. Le nombre d'étoiles octroyé à un message spécifique apparaîtra à côté de l'icone dans la barre de status du message. L'identité des votants sera indiquée dans le tooltip correspondant à l'icone d'étoile.
+* Ajouté le nombre d'étoiles envoyées et reçues par usager au dialogue de statistiques. Les étoiles octroyées à des messages subséquemment supprimés ne sont pas comptabilisées.
 * Ajouté les messages effacés par usager au dialogue de statistiques.
 * Correction pour les images et URLs qui n'étaient pas bien détectés dans certains cas, dont messages multi-lignes.
 * Ajouté re-focus automatique de la boîte de saisie de message après la sélection d'un destinataire par clic sur avatar.
