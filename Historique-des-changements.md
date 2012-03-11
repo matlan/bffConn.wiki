@@ -2,6 +2,7 @@
 * Introduction d'une fonction d'édition des messages. Il ne sera plus nécessaire d'effacer et re-saisir un message pour corriger une erreur! Cliquez sur Éditer dans la barre d'info du message à éditer et le texte en sera copié dans la boîte de saisie. Celle-ci affichera également le numéro du message en cours d'édition. Si vous changez d'idée, ESC annulera l'édition et le message ne sera aucunement altéré. À noter que vous ne pouvez éditer que les messages dont vous êtes l'auteur.
 * Ajouté le nombre de messages édités par usager au dialogue de statistiques. Les messages édités et subséquemment effacés ne sont pas comptabilisés.
 * Introduction d'un favicon pour l'application (l'icone visible dans le tab de votre browser). L'icone changera de couleur lorsque de nouveaux messages dont vous n'êtes pas l'auteur seront reçus. Tout clic ou entrée de texte dans la boîte de saisie réinitialisera l'avis de nouveaux messages.
+* Inversion des icones étoiles envoyées/reçus dans la table des statistiques.
 
 ### Version 0.30<br>
 * Introduction du système de _starring_! Cliquez sur l'étoile pour ajouter votre vote à un message, cliquez à nouveau pour le retirer. Le nombre d'étoiles octroyé à un message spécifique apparaîtra à côté de l'icone dans la barre de status du message. L'identité des votants sera indiquée dans le tooltip correspondant à l'icone d'étoile.
