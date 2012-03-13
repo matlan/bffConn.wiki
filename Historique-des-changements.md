@@ -1,3 +1,6 @@
+### Version 0.32<br>
+* Relâche purement cosmétique.
+
 ### Version 0.31<br>
 * Introduction d'une fonction d'édition des messages. Il ne sera plus nécessaire d'effacer et re-saisir un message pour corriger une erreur! Cliquez sur Éditer dans la barre d'info du message à éditer et le texte en sera copié dans la boîte de saisie. Celle-ci affichera également le numéro du message en cours d'édition. Si vous changez d'idée, ESC annulera l'édition et le message ne sera aucunement altéré. À noter que vous ne pouvez éditer que les messages dont vous êtes l'auteur.
 * Ajouté le nombre de messages édités par usager au dialogue de statistiques. Les messages édités et subséquemment effacés ne sont pas comptabilisés.
