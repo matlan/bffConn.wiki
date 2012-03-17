@@ -2,7 +2,7 @@
 * Changement du mode de communication GET par POST, ce qui permet d'insérer les commandes dans le POST data plutôt que dans l'URL.
 * Augmenté la limite de taille des messages à 4000 caractères (rendu possible par point précédent).
 * Ajouté un icone info qui mène à cette page, pour remplacer le moins esthétique "version x.xx". La version courante sera affichée dans le tooltip.
-* Ajouté clic-sur-image pour ouvrir une image dans un nouvel onglet, en version pleine taille.
+* Ajouté clic-sur-image pour ouvrir une image dans un nouvel onglet, en version pleine taille. À noter que ceci ne s'appliquera pas aux images déjà envoyés.
 * Ajout d'un retour à la fin du message lors du Enter. Ceci permet de faire Enter n'importe où dans un message qu'on saisit/édite au lieu de devoir retourner à la fin avant de le soumettre.
 
 ### Version 0.32<br>
