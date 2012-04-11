@@ -1,5 +1,5 @@
 ### Version 0.34<br>
-* Ajout de la visibilité de l'onglet comme critère de changement du favicon.  L'octo ne changera de couleur que si l'onglet n'est pas en avant-plan. Sélectionner cet onglet réinitialisera automatiquement l'indication de nouveaux messages, ramenant l'octo à sa couleur normale.
+* Ajout de la visibilité de l'onglet comme critère de changement du favicon.  L'octo ne changera de couleur que si l'onglet n'est pas à l'avant-plan. Sélectionner cet onglet réinitialisera automatiquement l'indication de nouveaux messages, ramenant l'octo à sa couleur normale.
 * Coloration distincte des messages ayant été reçus alors que l'onglet n'était pas à l'avant-plan. La coloration distincte demeurera jusqu'à ce que la boîte de saisie soit sélectionnée, ou que du texte y soit entré. Les messages reçus une fois l'onglet remis à l'avant-plan ne recevront pas de coloration distincte.
 
 ### Version 0.33<br>
