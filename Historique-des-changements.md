@@ -1,3 +1,7 @@
+### Version 0.35<br>
+* Changement du mode de polling pour la présence et les statistiques des usagers. Le status ne sera dorénavant demandé au serveur que s'il y a changement, basé sur un numéro de séquence de base de données. Ceci réduira significativement le traffic réseau (environ 90%). Ces changements devraient être transparents à l'usager.
+* Autre petite surprise inédite.
+
 ### Version 0.34<br>
 * Ajout de la visibilité de l'onglet comme critère de changement du favicon.  L'octo ne changera de couleur que si l'onglet n'est pas à l'avant-plan. Sélectionner cet onglet réinitialisera automatiquement l'indication de nouveaux messages, ramenant l'octo à sa couleur normale.
 * Coloration distincte des messages ayant été reçus alors que l'onglet n'était pas à l'avant-plan. La coloration distincte demeurera jusqu'à ce que la boîte de saisie soit sélectionnée, ou que du texte y soit entré. Les messages reçus une fois l'onglet remis à l'avant-plan ne recevront pas de coloration distincte.
