@@ -1,7 +1,7 @@
 ### Version 0.36<br>
 * Réécriture complète de la vue des messages, en API natif uniquement. Tout l'aspect cosmétique a été retiré du code et intégré au CSS. Ceci règle finalement les problèmes de performance à l'affichage initial des boîtes de message (vous crérez pas à ça!), ainsi qu'au chargement des messages anciens. Le nombre de messages chargés initialement passe de 100 à 200, et le nombre de messages anciens de 50 à 100. Cette refonte amène les limitations suivantes:
   * Le tooltip affiché sur les étoiles n'a plus de formattage. Ceci est dû au fait que le tooltip de base de GWT n'est pas HTML mais texte seulement. L'implantation d'un tooltip plus esthétique est prévue.
-  * Comme auparavant, il est possible de redimensionner verticalement la fenêtre de votre browser et la vue des messages s'ajustera en conséquence. Cependant, le code gérant ceci est pour le moment très BS et il est possible que sont fonctionnement soit douteux dans certains cas.
+  * La fenêtre des messages est temporairement de taille fixe, en attendant que certains problèmes liés au changement de la taille du browser soient résolus. 
   * Lors du chargement de messages anciens, le curseur n'est plus placé au message le plus vieux affiché avant le chargement: il demeure au haut de la vue des messages. Ceci est dû à des considérations techniques, mais peut-être serait-ce le comportement à adopter de toute façon? Quand on charge les vieux messages, on les lit du plus ancien au plus récent...
 
 ### Version 0.35<br>
