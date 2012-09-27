@@ -1,3 +1,7 @@
+### Version 0.37<br>
+* Refonte complète de la disposition principale de l'application, qui supporte maintenant un vrai _flowing layout_ vertical. Lorsque la dimension verticale du browser sera changée, la hauteur de la vue des messages s'ajustera en conséquence. Ceci permettra d'utiliser l'espace de façon plus optimale sur écrans de grande taille, tout en permettant une vue sans barre de défilement verticale globale sur petits écrans.
+**Note importante:** Comme le type de document a changé (doctype, de quirks à standards mode), il sera probablement nécessaire d'effacer la cache dans IE, qui est trop stupide pour vérifier la date du document principal. Les autres browsers se comportent de façon adéquate.
+
 ### Version 0.36<br>
 * Réécriture complète de la vue des messages, en API natif uniquement. Tout l'aspect cosmétique a été retiré du code et intégré au CSS. Ceci règle finalement les problèmes de performance à l'affichage initial des boîtes de message (vous crérez pas à ça!), ainsi qu'au chargement des messages anciens. Le nombre de messages chargés initialement passe de 100 à 200, et le nombre de messages anciens de 50 à 100. Cette refonte amène les limitations suivantes:
   * Le tooltip affiché sur les étoiles n'a plus de formattage. Ceci est dû au fait que le tooltip de base de GWT n'est pas HTML mais texte seulement. L'implantation d'un tooltip plus esthétique est prévue.
