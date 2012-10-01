@@ -1,3 +1,7 @@
+### Version 0.38<br>
+* Retouches cosmétiques dans la vue des messages pour éliminer des marges inconsistantes lorsque les messages n'ont qu'une ligne de texte. Ceci permet d'afficher un message de plus dans une fenêtre de taille verticale moyenne en économisant quelques pixels par boîte.
+* Ajout d'un retour automatique au bas de la vue des messages lors du redimensionnement vertical. Ceci ne sera exécuté que si le curseur était déjà au bas de la fenêtre lors du changement de dimension. Sinon, il demeurera à sa position courante.
+
 ### Version 0.37<br>
 * Refonte complète de la disposition principale de l'application, qui supporte maintenant un vrai _flowing layout_ vertical. Lorsque la dimension verticale du browser sera changée, la hauteur de la vue des messages s'ajustera en conséquence. Ceci permettra d'utiliser l'espace de façon plus optimale sur écrans de grande taille, tout en permettant une vue sans barre de défilement verticale globale sur petits écrans.
 **Note importante:** Comme le type de document a changé (doctype, de quirks à standards mode), il sera probablement nécessaire d'effacer la cache dans IE, qui est trop stupide pour vérifier la date du document principal. Les autres browsers se comportent de façon adéquate.
