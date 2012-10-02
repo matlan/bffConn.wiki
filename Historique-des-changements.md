@@ -1,4 +1,5 @@
 ### Version 0.38<br>
+* Introduction du mode compact, qui permet de temporairement cacher la barre d'info de gauche et le logo. Utiliser les boutons <- et -> pour passer d'un mode d'affichage à l'autre, ou encore CTRL-1 et CTRL-2 pour un accès rapide. Ce mode sera probablement apprécié de ceux qui utilisent l'application en cachette :-)
 * Retouches cosmétiques dans la vue des messages pour éliminer des marges inconsistantes lorsque les messages n'ont qu'une ligne de texte. Ceci permet d'afficher un message de plus dans une fenêtre de taille verticale moyenne en économisant quelques pixels par boîte.
 * Ajout d'un retour automatique au bas de la vue des messages lors du redimensionnement vertical. Ceci ne sera exécuté que si le curseur était déjà au bas de la fenêtre lors du changement de dimension. Sinon, il demeurera à sa position courante.
 
