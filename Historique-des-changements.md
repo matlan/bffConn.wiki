@@ -3,7 +3,7 @@
 * Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_!
 * Les images seront désormais affichées à leur taille réelle, avec une limite à 600 x 200 pixels. Auparavant, la taille verticale était fixe à 200 pixels et la largeur ajustée proportionnellement. À partir de cette version, le plus long des deux côtés sera le facteur limitatif, ce qui préviendra le débordement en cas d'image très large. Ceci permet aussi aux images de taille réduite d'être affichées sans _rescaling_.
 * Correction de quelques problèmes d'affichage mineurs, notamment lors du retrait d'une étoile à un message.
-* Amélioration permettant de faire passer l'affichage des anciens messages de _fast_ à _fucking fast_. Bugfix en fait, c'est fou ce que des parenthèses peuvent changer des fois.
+* Amélioration permettant de faire passer l'affichage des anciens messages de _fast_ à _fucking fast_. Bugfix en fait, c'est fou ce que des parenthèses peuvent changer des fois. Le nombre de messages downloadés passe de 100 à 200 par itération.
 
 ### Version 0.38<br>
 * Introduction du mode compact, qui permet de temporairement cacher la barre d'info de gauche et le logo. Utiliser les boutons <- et -> pour passer d'un mode d'affichage à l'autre, ou encore CTRL-1 et CTRL-2 pour un accès rapide. Ce mode sera probablement apprécié de ceux qui utilisent l'application en cachette :-)
