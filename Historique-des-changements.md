@@ -1,6 +1,6 @@
 ### Version 0.39<br>
 * L'analyse du contenu des messages, qui détecte les **@user**, les URL et les images sera désormais faite à l'affichage plutôt qu'à la saisie. Ceci permet plus de flexibilité tout en simplifiant le filtrage du contenu, car le texte original des messages n'aura plus à être altéré.
-* Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_!
+* Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_.
 * Les images seront désormais affichées à leur taille réelle, avec une limite à 600 x 200 pixels. Auparavant, la taille verticale était fixe à 200 pixels et la largeur ajustée proportionnellement. À partir de cette version, le plus long des deux côtés sera le facteur limitatif, ce qui préviendra le débordement en cas d'image très large. Ceci permet aussi aux images de taille réduite d'être affichées sans _rescaling_.
 * Correction de quelques problèmes d'affichage mineurs, notamment lors du retrait d'une étoile à un message.
 * Amélioration permettant de faire passer l'affichage des anciens messages de _fast_ à _fucking fast_. Bugfix en fait, c'est fou ce que des parenthèses peuvent changer des fois. Le nombre de messages downloadés passe de 100 à 200 par itération.
