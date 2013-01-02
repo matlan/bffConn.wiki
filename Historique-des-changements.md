@@ -1,3 +1,10 @@
+### Version 0.39<br>
+* L'analyse du contenu des messages, qui détecte les **@user**, les URL et les images sera désormais faite à l'affichage plutôt qu'à la saisie. Ceci permet plus de flexibilité tout en simplifiant le filtrage du contenu, car le texte original des messages n'aura plus à être altéré.
+* Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_!
+* Les images seront désormais affichées à leur taille réelle, avec une limite à 600 x 200 pixels. Auparavant, la taille verticale était fixe à 200 pixels et la largeur ajustée proportionnellement. À partir de cette version, le plus long des deux côtés sera le facteur limitatif, ce qui préviendra le débordement en cas d'image très large. Ceci permet aussi aux images de taille réduite d'être affichées sans _rescaling_.
+* Correction de quelques problèmes d'affichage mineurs, notamment lors du retrait d'une étoile à un message.
+* Amélioration permettant de faire passer l'affichage des anciens messages de _fast_ à _fucking fast_. Bugfix en fait, c'est fou ce que des parenthèses peuvent changer des fois.
+
 ### Version 0.38<br>
 * Introduction du mode compact, qui permet de temporairement cacher la barre d'info de gauche et le logo. Utiliser les boutons <- et -> pour passer d'un mode d'affichage à l'autre, ou encore CTRL-1 et CTRL-2 pour un accès rapide. Ce mode sera probablement apprécié de ceux qui utilisent l'application en cachette :-)
 * Retouches cosmétiques dans la vue des messages pour éliminer des marges inconsistantes lorsque les messages n'ont qu'une ligne de texte. Ceci permet d'afficher un message de plus dans une fenêtre de taille verticale moyenne en économisant quelques pixels par boîte.
