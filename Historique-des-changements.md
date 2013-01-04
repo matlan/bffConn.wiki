@@ -3,7 +3,7 @@
 * Correction au _youtube embedding_ pour n'afficher que le nom du site dans le cas où le lien pointe vers youtube, mais pas vers un vidéo (bug rapporté par Isa).
 * La taille des vidéos youtube a été réduite de 20% pour économiser de l'espace et améliorer l'esthétique.
 * Les vidéos youtube seront précédés et suivis d'un saut de ligne automatique (à l'instar des images statiques). Vous n'avez pas à vous préoccuper d'en insérer un manuellement dans votre texte.
-* La grille des statistiques sera maintenant triée par ordre décroissant par défaut, basé sur la colonne du nombre de messages envoyés. 
+* La grille des statistiques sera maintenant triée par ordre décroissant par défaut, basé sur la colonne du nombre de messages envoyés. L'ancien tri, par défaut sur le user ID, n'était pas des plus pertinents.
 
 ### Version 0.39<br>
 * L'analyse du contenu des messages, qui détecte les **@user**, les URL et les images sera désormais faite à l'affichage plutôt qu'à la saisie. Ceci permet plus de flexibilité tout en simplifiant le filtrage du contenu, car le texte original des messages n'aura plus à être altéré.
