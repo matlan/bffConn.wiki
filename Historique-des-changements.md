@@ -1,4 +1,4 @@
-### Version 0.39<br>
+### Version 0.40<br>
 * Les liens vers les sites externes seront maintenant représentés par le nom du site référé, plutôt que seulement "lien". Ceci permettra à l'utilisateur de voir vers quel site il est dirigé, sans générer l'encombrement d'inclure l'URL complet.
 * Correction au _youtube embedding_ pour n'afficher que le nom du site dans le cas où le lien pointe vers youtube, mais pas vers un vidéo (bug rapporté par Isa).
 * La taille des vidéos youtube a été réduite de 20% pour économiser de l'espace et améliorer l'esthétique.
