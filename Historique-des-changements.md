@@ -1,4 +1,11 @@
 ### Version 0.39<br>
+* Les liens vers les sites externes seront maintenant représentés par le nom du site référé, plutôt que seulement "lien". Ceci permettra à l'utilisateur de voir vers quel site il est dirigé, sans générer l'encombrement d'inclure l'URL complet.
+* Correction au _youtube embedding_ pour n'afficher que le nom du site dans le cas où le lien pointe vers youtube, mais pas vers un vidéo (bug rapporté par Isa).
+* La taille des vidéos youtube a été réduite de 20% pour économiser de l'espace et améliorer l'esthétique.
+* Les vidéos youtube seront précédés et suivis d'un saut de ligne automatique (à l'instar des images statiques). Vous n'avez pas à vous préoccuper d'en insérer un manuellement dans votre texte.
+* La grille des statistiques sera maintenant triée par ordre décroissant par défaut, basé sur la colonne du nombre de messages envoyés. 
+
+### Version 0.39<br>
 * L'analyse du contenu des messages, qui détecte les **@user**, les URL et les images sera désormais faite à l'affichage plutôt qu'à la saisie. Ceci permet plus de flexibilité tout en simplifiant le filtrage du contenu, car le texte original des messages n'aura plus à être altéré.
 * Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_.
 * Les images seront désormais affichées à leur taille réelle, avec une limite à 600 x 200 pixels. Auparavant, la taille verticale était fixe à 200 pixels et la largeur ajustée proportionnellement. À partir de cette version, le plus long des deux côtés sera le facteur limitatif, ce qui préviendra le débordement en cas d'image très large. Ceci permet aussi aux images de taille réduite d'être affichées sans _rescaling_.
