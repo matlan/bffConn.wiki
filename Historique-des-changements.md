@@ -4,6 +4,7 @@
 * Correction au _youtube embedding_ pour n'afficher que le nom du site dans le cas où le lien pointe vers youtube, mais pas vers un vidéo (bug rapporté par Isa).
 * La taille des vidéos youtube a été réduite de 20% pour économiser de l'espace et améliorer l'esthétique.
 * Les vidéos youtube seront précédés et suivis d'un saut de ligne automatique (à l'instar des images statiques). Vous n'avez pas à vous préoccuper d'en insérer un manuellement dans votre texte.
+* Ajout d'un filtre à la localisation, pour éviter les accidents avec des tags mal construits. Les restrictions sont les mêmes que pour les messages réguliers.
 * La grille des statistiques sera maintenant triée par ordre décroissant par défaut, basé sur la colonne du nombre de messages envoyés. L'ancien tri, par défaut sur le user ID, n'était pas des plus pertinents.
 
 ### Version 0.39<br>
