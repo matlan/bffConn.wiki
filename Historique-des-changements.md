@@ -1,3 +1,6 @@
+### Version 0.41<br>
+* Ajout de l'auteur et de la date et l'heure au message du jour.
+
 ### Version 0.40<br>
 * Refonte presque complète de l'en-tête de l'application, en API natif, pour permettre le point suivant.
 * Introduction du message du jour. Il est maintenant possible d'afficher un message du jour qui apparaîtra dans l'en-tête de façon statique, lorsque vous avez un message important ou d'intérêt général à passer. Pour définir le message du jour, envoyez simplement un message à @mdj, ou encore un message vide pour le supprimer. Seul un @mdj en début de message sera pris en compte. Les tags sont permis avec les mêmes restrictions que pour les messages réguliers, veuillez donc faire preuve de sobriété :). Les URLs mis dans le mdj seront affichés comme des liens, mais les images ne seront pas téléchargées.
