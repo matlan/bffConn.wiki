@@ -1,5 +1,6 @@
 ### Version 0.41<br>
 * Ajout de l'auteur et de la date et l'heure au message du jour.
+* Changement d'encodage dans la DB pour permettre les messages avec caractères internationaux (autres que les accents LATIN-1).
 
 ### Version 0.40<br>
 * Refonte presque complète de l'en-tête de l'application, en API natif, pour permettre le point suivant.
