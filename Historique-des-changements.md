@@ -1,3 +1,8 @@
+### Version 0.42<br>
+* Refonte complète de la fonction message du jour (l'implantation originale était plus un essai qu'une version définitive). L'information sera dorénavant mise dans une table spécifique et un API réservé à sa transmission au serveur a été créé. Les messages destinés au mdj ne seront plus transmis comme des messages réguliers. De ce fait, ils n'apparaîtront plus parmi les messages mais seront directement affichés dans l'en-tête. Puisque la plupart des utilisateurs effaçaient de toute façon leur message du jour après l'avoir transmis, ce nouveau comportement semblait désirable. Aussi à noter, le message du jour apparaîtra instantanément dans l'en-tête lorsque modifié et non au prochain polling. La façon de modifier le mdj ne change pas pour les usagers (@mdj blabla).
+* Ajout d'une fonctionnalité de timeout pour les messages du jour: ils seront automatiquement retirés après 24h d'affichage. Il a d'abord été considéré de les retirer à minuit, mais ceci donnerait un temps de vie trop court aux mdj envoyés en fin de soirée.
+* Correction potentielle pour le problème des messages perdus sur unités n'ayant pas de connexion permanente. 
+
 ### Version 0.41<br>
 * Ajout de l'auteur et de la date et l'heure au message du jour.
 * Changement d'encodage dans la DB pour permettre les messages avec caractères internationaux (autres que les accents LATIN-1).
