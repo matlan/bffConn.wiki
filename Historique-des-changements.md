@@ -4,6 +4,7 @@
 * La fonction d'effacement a aussi été étendue au message du jour. Il est toujours possible d'effacer le mdj en lui transmettant un message vide, mais un bouton d'effacement est aussi disponible dans sa barre d'icones. À noter que l'effacement du mdj est accessible à tous les usagers, et non seulement à l'auteur comme les messages réguliers.
 * Ajout d'une fonctionnalité de _timeout_ pour les messages du jour: ils seront automatiquement retirés après 24h d'affichage. Il a d'abord été considéré de les retirer à minuit, mais ceci donnerait un temps de vie trop court aux mdj envoyés en fin de soirée.
 * Correction potentielle pour le problème des messages perdus sur unités n'ayant pas de connexion permanente. 
+* Ajout d'un retour au bas de la boîte de messages forcé pour quelques secondes lors de la réception de nouveaux messages. Ceci permettra de garder la position au message le plus récent lors du chargement de contenu dont la taille n'est pas connue d'avance (images). Ce retour forcé n'est activé que si la vue était déjà au message le plus récent, et annulé si l'usager défile vers les messages plus anciens manuellement.
 
 ### Version 0.41<br>
 * Ajout de l'auteur et de la date et l'heure au message du jour.
