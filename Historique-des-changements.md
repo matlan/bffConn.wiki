@@ -8,7 +8,8 @@
 * Augmentation générale de la taille des fontes
 * Mode compact sélectionné par défaut
 * Refonte de la vue des messages pour permettre le flow horizontal, ce qui permet une occupation plus optimale de l'espace sur mobile et prévient le clipping à droite. 
-* Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition. 
+* Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition.
+* Affichage abrégé du status des messages
 <br><br>**Modifications environnement de développement:**
 * Port du projet entier vers Maven et amélioration du système de déploiement. Les dépendances commençaient à être gossantes à maintenir manuellement. 
 * Intégration RestyGWT et Spring-MVC pour communication client-servlet. Fonctionnel mais encore au state prototype.
