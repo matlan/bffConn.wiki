@@ -1,3 +1,18 @@
+### Version 0.50<br>
+* Refonte de la boîte de saisie pour éliminer certains widgets indésirables.
+* Grâce au point ci-haut: l'insertion des destinataires @Nick se fait maintenant à la position courante du curseur et non en fin de message. Des espaces seront automatiquement insérés avant et après le destinataire.
+* Messages de download affichés dans l'en-tête en mode compact
+* Quelques corrections mineures au CSS.
+<br><br>**Modifications spécifique aux mobiles:**
+* Augmentation de la taille de la fonte de la boîte de saisie 
+* Augmentation générale de la taille des fontes
+* Mode compact sélectionné par défaut
+* Refonte de la vue des messages pour permettre le flow horizontal, ce qui permet une occupation plus optimale de l'espace sur mobile et prévient le clipping à droite. 
+* Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition. 
+<br><br>**Modifications environnement de développement:**
+* Port du projet entier vers Maven et amélioration du système de déploiement. Les dépendances commençaient à être gossantes à maintenir manuellement. 
+* Intégration RestyGWT et Spring-MVC pour communication client-servlet. Fonctionnel mais pas encore utilisé.
+
 ### Version 0.42<br>
 * Refonte complète de la fonction message du jour (l'implantation originale était plus un essai qu'une version définitive). L'information sera dorénavant mise dans une table spécifique et un API réservé à sa transmission au serveur a été créé. Les messages destinés au mdj ne seront plus transmis comme des messages réguliers. De ce fait, ils n'apparaîtront plus parmi les messages usager mais seront directement affichés dans l'en-tête. Puisque la plupart des utilisateurs effaçaient de toute façon leur message du jour après l'avoir transmis, ce nouveau comportement semblait désirable. Aussi à noter, le message du jour apparaîtra instantanément dans l'en-tête lorsque modifié et non au prochain polling. La façon de modifier le mdj ne change pas pour les usagers (@mdj blabla).
 * Grâce à la flexibilité apportée par le point précédent, le _starring_ est maintenant supporté sur le message du jour (utiliser la barre d'icones sous la date du mdj) . Les étoiles octroyées au message du jour seront comptabilisées dans les statistiques. Cependant, en raison de son caractère éphemère, le message lui-même ne sera pas comptabilisé dans les statistiques de messages transmis. 
