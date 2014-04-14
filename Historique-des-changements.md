@@ -11,7 +11,7 @@
 * Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition. 
 <br><br>**Modifications environnement de développement:**
 * Port du projet entier vers Maven et amélioration du système de déploiement. Les dépendances commençaient à être gossantes à maintenir manuellement. 
-* Intégration RestyGWT et Spring-MVC pour communication client-servlet. Fonctionnel mais pas encore utilisé.
+* Intégration RestyGWT et Spring-MVC pour communication client-servlet. Fonctionnel mais encore au state prototype.
 
 ### Version 0.42<br>
 * Refonte complète de la fonction message du jour (l'implantation originale était plus un essai qu'une version définitive). L'information sera dorénavant mise dans une table spécifique et un API réservé à sa transmission au serveur a été créé. Les messages destinés au mdj ne seront plus transmis comme des messages réguliers. De ce fait, ils n'apparaîtront plus parmi les messages usager mais seront directement affichés dans l'en-tête. Puisque la plupart des utilisateurs effaçaient de toute façon leur message du jour après l'avoir transmis, ce nouveau comportement semblait désirable. Aussi à noter, le message du jour apparaîtra instantanément dans l'en-tête lorsque modifié et non au prochain polling. La façon de modifier le mdj ne change pas pour les usagers (@mdj blabla).
