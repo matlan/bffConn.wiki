@@ -2,11 +2,12 @@
 * Refonte de la boîte de saisie pour éliminer certains widgets indésirables.
 * Grâce au point ci-haut: l'insertion des destinataires @Nick se fait maintenant à la position courante du curseur et non en fin de message. Des espaces seront automatiquement insérés avant et après le destinataire.
 * Messages de download affichés dans l'en-tête en mode compact
-* Quelques corrections mineures au CSS.
+* Quelques corrections mineures au CSS et retouches esthétiques.
+* Vue des usagers en ligne dans la barre d'icones en mode compact.
 <br><br>**Modifications spécifique aux mobiles:**
-* Augmentation de la taille de la fonte de la boîte de saisie 
-* Augmentation générale de la taille des fontes
-* Mode compact sélectionné par défaut
+* Augmentation de la taille de la fonte de la boîte de saisie. 
+* Augmentation générale de la taille des fontes.
+* Mode compact sélectionné par défaut.
 * Refonte de la vue des messages pour permettre le flow horizontal, ce qui permet une occupation plus optimale de l'espace sur mobile et prévient le clipping à droite. 
 * Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition.
 * Affichage abrégé du status des messages
