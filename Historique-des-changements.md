@@ -1,6 +1,8 @@
 ### Version 0.51<br>
 * Refonte des styles avec CSS-reset pour plus d'uniformité inter-plateformes.
 * Localisation en mode clipped pour empêcher le saut de ligne. La partie excédentaire sera cachée (taille de l'excédent dépendant de la largeur d'écran disponible).
+* Le curseur sera mis après le @Nick lors de l'insertion
+* Le focus de la boîte d'édition sera conservé lors d'un click sur avatar dans la boîte "En ligne". Il y avait condition de course entre le click et le setFocus.
 * Retouches cosmétiques
 <br><br>**Modifications spécifique aux mobiles:**
 * Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
