@@ -1,3 +1,10 @@
+### Version 0.51<br>
+* Refonte des styles avec CSS-reset pour plus d'uniformité inter-plateformes.
+* Localisation en mode clipped pour empêcher le saut de ligne. La partie excédentaire sera cachée (taille de l'excédent dépendant de la largeur d'écran disponible).
+* Retouches cosmétiques
+<br><br>**Modifications spécifique aux mobiles:**
+* Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones
+
 ### Version 0.50<br>
 * Refonte de la boîte de saisie pour éliminer certains widgets indésirables.
 * Grâce au point ci-haut: l'insertion des destinataires @Nick se fait maintenant à la position courante du curseur et non en fin de message. Des espaces seront automatiquement insérés avant et après le destinataire.
