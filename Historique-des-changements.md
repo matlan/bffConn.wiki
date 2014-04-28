@@ -4,6 +4,7 @@
 * Le curseur sera mis après le @Nick lors de l'insertion
 * Le focus de la boîte d'édition sera conservé lors d'un click sur avatar dans la boîte "En ligne". Il y avait condition de course entre le click et le setFocus.
 * Fixé la taille des éléments de la barre d'icones nord pour éviter le débordement à droite dépendant du nombre d'usagers présents en mode compact sur desktop.
+* Éliminé le resizer de la boîte d'édition et ajusté le layout.
 * Retouches cosmétiques
 <br><br>**Modifications spécifique aux mobiles:**
 * Retrait du nom dans l'info des messages pour économiser un peu plus d'espace horizontal.
