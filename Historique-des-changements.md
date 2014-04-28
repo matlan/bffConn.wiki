@@ -6,6 +6,7 @@
 * Fixé la taille des éléments de la barre d'icones nord pour éviter le débordement à droite dépendant du nombre d'usagers présents en mode compact sur desktop.
 * Retouches cosmétiques
 <br><br>**Modifications spécifique aux mobiles:**
+* Retrait du nom dans l'info des messages pour économiser un peu plus d'espace horizontal.
 * Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
   * Taille spécifique pour boîte d'édition
   * Taille spécifique pour icones des boîtes de messages (différents portrait / landscape)
