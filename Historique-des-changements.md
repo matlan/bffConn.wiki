@@ -3,7 +3,10 @@
 * Localisation en mode clipped pour empêcher le saut de ligne. La partie excédentaire sera cachée (taille de l'excédent dépendant de la largeur d'écran disponible).
 * Retouches cosmétiques
 <br><br>**Modifications spécifique aux mobiles:**
-* Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones
+* Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
+  * Taille spécifique pour boîte d'édition
+  * Taille spécifique pour icones des boîtes de messages (différents portrait / landscape)
+  * Taille spécifique pour texte des boutons des boîtes de messages (différents portrait / landscape)
 
 ### Version 0.50<br>
 * Refonte de la boîte de saisie pour éliminer certains widgets indésirables.
