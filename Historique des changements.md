@@ -1,0 +1,165 @@
+### Version 0.52<br>
+* Retrait complet des sélections de style en fonction de la plateforme dans le code. Les styles sont maintenant dans des stylesheets distincts et chargés selon la plateforme détectée (desktop, mobile, iphone). Ceci a pour but de faciliter la maintenance mais ne devrait avoir aucune incidence sur le visuel pour les usagers. Cependant, comme il s'agit d'un changement à haut risque d'erreurs, il y en aura probablement: veuillez signaler toute anomalie spécifique à une plateforme.
+* Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui permet facilement des ajustements de taille. La taille sur mobile a donc été modifiée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
+<br><br>**Modifications spécifique aux mobiles:**
+* Ajusté la taille de la boîte de saisie et de sa fonte de façon à afficher deux lignes de texte complètes (portrait et landscape)
+
+### Version 0.51<br>
+* Refonte des styles avec CSS-reset pour plus d'uniformité inter-plateformes.
+* Localisation en mode clipped pour empêcher le saut de ligne. La partie excédentaire sera cachée (taille de l'excédent dépendant de la largeur d'écran disponible).
+* Le curseur sera mis après le @Nick lors de l'insertion
+* Le focus de la boîte d'édition sera conservé lors d'un click sur avatar dans la boîte "En ligne". Il y avait condition de course entre le click et le setFocus.
+* Fixé la taille des éléments de la barre d'icones nord pour éviter le débordement à droite dépendant du nombre d'usagers présents en mode compact sur desktop.
+* Éliminé le resizer de la boîte d'édition et ajusté le layout.
+* Retouches cosmétiques
+<br><br>**Modifications spécifique aux mobiles:**
+* Retrait du nom dans l'info des messages pour économiser un peu plus d'espace horizontal.
+* Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
+  * Taille spécifique pour boîte d'édition
+  * Taille spécifique pour icones des boîtes de messages (différents portrait / landscape)
+  * Taille spécifique pour texte des boutons des boîtes de messages (différents portrait / landscape)
+
+### Version 0.50<br>
+* Refonte de la boîte de saisie pour éliminer certains widgets indésirables.
+* Grâce au point ci-haut: l'insertion des destinataires @Nick se fait maintenant à la position courante du curseur et non en fin de message. Des espaces seront automatiquement insérés avant et après le destinataire.
+* Messages de download affichés dans l'en-tête en mode compact
+* Quelques corrections mineures au CSS et retouches esthétiques.
+* Vue des usagers en ligne dans la barre d'icones en mode compact.
+<br><br>**Modifications spécifique aux mobiles:**
+* Augmentation de la taille de la fonte de la boîte de saisie. 
+* Augmentation générale de la taille des fontes.
+* Mode compact sélectionné par défaut.
+* Refonte de la vue des messages pour permettre le flow horizontal, ce qui permet une occupation plus optimale de l'espace sur mobile et prévient le clipping à droite. 
+* Désactivé le zoom usager pour empêcher les variations intempestives de taille lors de l'édition.
+* Affichage abrégé du status des messages
+<br><br>**Modifications environnement de développement:**
+* Port du projet entier vers Maven et amélioration du système de déploiement. Les dépendances commençaient à être gossantes à maintenir manuellement. 
+* Intégration RestyGWT et Spring-MVC pour communication client-servlet. Fonctionnel mais encore au state prototype.
+
+### Version 0.42<br>
+* Refonte complète de la fonction message du jour (l'implantation originale était plus un essai qu'une version définitive). L'information sera dorénavant mise dans une table spécifique et un API réservé à sa transmission au serveur a été créé. Les messages destinés au mdj ne seront plus transmis comme des messages réguliers. De ce fait, ils n'apparaîtront plus parmi les messages usager mais seront directement affichés dans l'en-tête. Puisque la plupart des utilisateurs effaçaient de toute façon leur message du jour après l'avoir transmis, ce nouveau comportement semblait désirable. Aussi à noter, le message du jour apparaîtra instantanément dans l'en-tête lorsque modifié et non au prochain polling. La façon de modifier le mdj ne change pas pour les usagers (@mdj blabla).
+* Grâce à la flexibilité apportée par le point précédent, le _starring_ est maintenant supporté sur le message du jour (utiliser la barre d'icones sous la date du mdj) . Les étoiles octroyées au message du jour seront comptabilisées dans les statistiques. Cependant, en raison de son caractère éphemère, le message lui-même ne sera pas comptabilisé dans les statistiques de messages transmis. 
+* La fonction d'effacement a aussi été étendue au message du jour. Il est toujours possible d'effacer le mdj en lui transmettant un message vide, mais un bouton d'effacement est aussi disponible dans sa barre d'icones. À noter que l'effacement du mdj est accessible à tous les usagers, et non seulement à l'auteur comme les messages réguliers.
+* Ajout d'une fonctionnalité de _timeout_ pour les messages du jour: ils seront automatiquement retirés après 24h d'affichage. Il a d'abord été considéré de les retirer à minuit, mais ceci donnerait un temps de vie trop court aux mdj envoyés en fin de soirée.
+* Correction potentielle pour le problème des messages perdus sur unités n'ayant pas de connexion permanente. Le problème a pu être reproduit en utilisant un laptop auquel le wifi était coupé par intermittence, et semble réglé. Moins pire en tout cas.
+* Ajout d'un retour au bas de la boîte de messages forcé pour quelques secondes lors de la réception de nouveaux messages. Ceci permettra de garder la position au message le plus récent lors du chargement de contenu dont la taille n'est pas connue d'avance (images). Ce retour forcé n'est activé que si la vue était déjà au message le plus récent.
+
+### Version 0.41<br>
+* Ajout de l'auteur et de la date et l'heure au message du jour.
+* Changement d'encodage dans la DB pour permettre les messages avec caractères internationaux (autres que les accents LATIN-1).
+
+### Version 0.40<br>
+* Refonte presque complète de l'en-tête de l'application, en API natif, pour permettre le point suivant.
+* Introduction du message du jour. Il est maintenant possible d'afficher un message du jour qui apparaîtra dans l'en-tête de façon statique, lorsque vous avez un message important ou d'intérêt général à passer. Pour définir le message du jour, envoyez simplement un message à @mdj, ou encore un message vide pour le supprimer. Seul un @mdj en début de message sera pris en compte. Les tags sont permis avec les mêmes restrictions que pour les messages réguliers, veuillez donc faire preuve de sobriété :). Les URLs mis dans le mdj seront affichés comme des liens, mais les images ne seront pas téléchargées.
+* Les liens vers les sites externes seront maintenant représentés par le nom du site référé, plutôt que seulement "lien". Ceci permettra à l'utilisateur de voir vers quel site il est dirigé, sans générer l'encombrement d'inclure l'URL complet.
+* Correction au _youtube embedding_ pour n'afficher que le nom du site dans le cas où le lien pointe vers youtube, mais pas vers un vidéo (bug rapporté par Isa). Un regex est maintenant utilisé pour tenter de détecter la majorité des formats, incluant les short URLs youtu.be.
+* La taille des vidéos youtube a été réduite de 20% pour économiser de l'espace et améliorer l'esthétique.
+* Les vidéos youtube seront précédés et suivis d'un saut de ligne automatique (à l'instar des images statiques). Vous n'avez pas à vous préoccuper d'en insérer un manuellement dans votre texte.
+* Ajout d'un filtre à la localisation, pour éviter les accidents avec des tags mal construits. Les restrictions sont les mêmes que pour les messages réguliers.
+* La grille des statistiques sera maintenant triée par ordre décroissant par défaut, basé sur la colonne du nombre de messages envoyés. L'ancien tri, par défaut sur le user ID, n'était pas des plus pertinents.
+
+### Version 0.39<br>
+* L'analyse du contenu des messages, qui détecte les **@user**, les URL et les images sera désormais faite à l'affichage plutôt qu'à la saisie. Ceci permet plus de flexibilité tout en simplifiant le filtrage du contenu, car le texte original des messages n'aura plus à être altéré.
+* Conséquence du point précédent, le chat supporte maintenant le _Youtube embedding_.
+* Les images seront désormais affichées à leur taille réelle, avec une limite à 600 x 200 pixels. Auparavant, la taille verticale était fixe à 200 pixels et la largeur ajustée proportionnellement. À partir de cette version, le plus long des deux côtés sera le facteur limitatif, ce qui préviendra le débordement en cas d'image très large. Ceci permet aussi aux images de taille réduite d'être affichées sans _rescaling_.
+* Correction de quelques problèmes d'affichage mineurs, notamment lors du retrait d'une étoile à un message.
+* Amélioration permettant de faire passer l'affichage des anciens messages de _fast_ à _fucking fast_. Bugfix en fait, c'est fou ce que des parenthèses peuvent changer des fois. Le nombre de messages downloadés passe par conséquent de 100 à 200 par itération.
+
+### Version 0.38<br>
+* Introduction du mode compact, qui permet de temporairement cacher la barre d'info de gauche et le logo. Utiliser les boutons <- et -> pour passer d'un mode d'affichage à l'autre, ou encore CTRL-1 et CTRL-2 pour un accès rapide. Ce mode sera probablement apprécié de ceux qui utilisent l'application en cachette :-)
+* Retouches cosmétiques dans la vue des messages pour éliminer des marges inconsistantes lorsque les messages n'ont qu'une ligne de texte. Ceci permet d'afficher un message de plus dans une fenêtre de taille verticale moyenne en économisant quelques pixels par boîte.
+* Ajout d'un retour automatique au bas de la vue des messages lors du redimensionnement vertical. Ceci ne sera exécuté que si le curseur était déjà au bas de la fenêtre lors du changement de dimension. Sinon, il demeurera à sa position courante.
+
+### Version 0.37<br>
+* Refonte complète de la disposition principale de l'application, qui supporte maintenant un vrai _flowing layout_ vertical. Lorsque la dimension verticale du browser sera changée, la hauteur de la vue des messages s'ajustera en conséquence. Ceci permettra d'utiliser l'espace de façon plus optimale sur écrans de grande taille, tout en permettant une vue sans barre de défilement verticale globale sur petits écrans.
+**Note importante:** Comme le type de document a changé (doctype, de quirks à standards mode), il sera probablement nécessaire d'effacer la cache dans IE, qui est trop stupide pour vérifier la date du document principal. Les autres browsers se comportent de façon adéquate.
+
+### Version 0.36<br>
+* Réécriture complète de la vue des messages, en API natif uniquement. Tout l'aspect cosmétique a été retiré du code et intégré au CSS. Ceci règle finalement les problèmes de performance à l'affichage initial des boîtes de message (vous crérez pas à ça!), ainsi qu'au chargement des messages anciens. Le nombre de messages chargés initialement passe de 100 à 200, et le nombre de messages anciens de 50 à 100. Cette refonte amène les limitations suivantes:
+  * Le tooltip affiché sur les étoiles n'a plus de formattage. Ceci est dû au fait que le tooltip de base de GWT n'est pas HTML mais texte seulement. L'implantation d'un tooltip plus esthétique est prévue.
+  * La fenêtre des messages est temporairement de taille fixe, en attendant que certains problèmes liés au changement de la taille du browser soient résolus. 
+  * Lors du chargement de messages anciens, le curseur n'est plus placé au message le plus vieux affiché avant le chargement: il demeure au haut de la vue des messages. Ceci est dû à des considérations techniques, mais peut-être serait-ce le comportement à adopter de toute façon? Quand on charge les vieux messages, on les lit du plus ancien au plus récent...
+
+### Version 0.35<br>
+* Changement du mode de polling pour la présence et les statistiques des usagers. Le status ne sera dorénavant demandé au serveur que s'il y a changement, basé sur un numéro de séquence de base de données. Ceci réduira significativement le traffic réseau (environ 90%). Ces changements devraient être transparents à l'usager.
+* Autre petite surprise inédite.
+
+### Version 0.34<br>
+* Ajout de la visibilité de l'onglet comme critère de changement du favicon.  L'octo ne changera de couleur que si l'onglet n'est pas à l'avant-plan. Sélectionner cet onglet réinitialisera automatiquement l'indication de nouveaux messages, ramenant l'octo à sa couleur normale.
+* Coloration distincte des messages ayant été reçus alors que l'onglet n'était pas à l'avant-plan. La coloration distincte demeurera jusqu'à ce que la boîte de saisie soit sélectionnée, ou que du texte y soit entré. Les messages reçus une fois l'onglet remis à l'avant-plan ne recevront pas de coloration distincte.
+
+**À noter**: ces fonctionnalités ne seront disponibles que dans Chrome.
+
+### Version 0.33<br>
+* Changement du mode de communication GET par POST, ce qui permet d'insérer les commandes dans le POST data plutôt que dans l'URL.
+* Augmenté la limite de taille des messages à 4000 caractères (rendu possible par point précédent).
+* Ajouté un icone info qui mène à cette page, pour remplacer le moins esthétique "version x.xx". La version courante sera affichée dans le tooltip.
+* Ajouté clic-sur-image pour ouvrir une image dans un nouvel onglet, en version pleine taille. À noter que ceci ne s'appliquera pas aux images déjà envoyés.
+* Ajout d'un retour à la fin du message lors du Enter. Ceci permet de faire Enter n'importe où dans un message qu'on saisit/édite au lieu de devoir retourner à la fin avant de le soumettre.
+
+### Version 0.32<br>
+* Relâche purement cosmétique.
+
+### Version 0.31<br>
+* Introduction d'une fonction d'édition des messages. Il ne sera plus nécessaire d'effacer et re-saisir un message pour corriger une erreur! Cliquez sur Éditer dans la barre d'info du message à éditer et le texte en sera copié dans la boîte de saisie. Celle-ci affichera également le numéro du message en cours d'édition. Si vous changez d'idée, ESC annulera l'édition et le message ne sera aucunement altéré. À noter que vous ne pouvez éditer que les messages dont vous êtes l'auteur.
+* Ajouté le nombre de messages édités par usager au dialogue de statistiques. Les messages édités et subséquemment effacés ne sont pas comptabilisés.
+* Introduction d'un favicon pour l'application (l'icone visible dans le tab de votre browser). L'icone changera de couleur lorsque de nouveaux messages dont vous n'êtes pas l'auteur seront reçus. Tout clic ou entrée de texte dans la boîte de saisie réinitialisera l'avis de nouveaux messages.
+* Inversion des icones étoiles envoyées/reçus dans la table des statistiques.
+
+### Version 0.30<br>
+* Introduction du système de _starring_! Cliquez sur l'étoile pour ajouter votre vote à un message, cliquez à nouveau pour le retirer. Le nombre d'étoiles octroyé à un message spécifique apparaîtra à côté de l'icone dans la barre de status du message. L'identité des votants sera indiquée dans le tooltip correspondant à l'icone d'étoile.
+* Ajouté le nombre d'étoiles envoyées et reçues par usager au dialogue de statistiques. Les étoiles octroyées à des messages subséquemment supprimés ne sont pas comptabilisées.
+* Ajouté les messages effacés par usager au dialogue de statistiques.
+* Correction pour les images et URLs qui n'étaient pas bien détectés dans certains cas, dont messages multi-lignes.
+* Ajouté re-focus automatique de la boîte de saisie de message après la sélection d'un destinataire par clic sur avatar.
+
+### Version 0.29<br>
+* Implantation de la gestion de versions de DB, ce qui permettra de détecter et localiser les changements à des messages existants plutôt que seulement la présence de nouveaux messages. Ce changement de mode de fonctionnement permettra l'implantation de fonctionnalités telles que la suppressions et l'édition des messages, l'ajout d'attributs (stars), et un meilleur mécanisme de polling.
+* Introduction d'une barre d'icones dans la zone de status des messages. La fonctionnalité "Étoiler" n'est pas encore implantée: utilisez l'icone à vos risques. 
+* Introduction de la fonction de suppression des messages. Tout message supprimé sera marqué comme tel dans la base de données et disparaîtra de la vue des messages de tous les usagers. À noter que vous ne pouvez effacer que les messages dont vous êtes l'auteur. (validé côté client seulement pour le moment).
+* Correction de la fonction de saut de ligne à la saisie du texte (shift-enter) qui avait été brisée.
+
+### Version 0.28<br>
+* Introduction d'une nouvelle vue des messages (ticket #7). Ceci permet d'insérer des messages dans la vue ailleurs qu'en fin de liste, et éventuellement d'éditer des messages déjà existants. Il s'agit d'un changement majeur dans la gestion des messages affichés, nécessaire à l'introduction de plusieurs autres fonctionnalités. Bien qu'en théorie invisibles à l'usager, ces changements pourraient apporter certaines anomalies d'affichage.
+* Introduction d'un mode de téléchargement des messages plus anciens que ceux affichés (rendu possible par changements pour #7). Lorsque la barre de défilement est placée complètement au haut de la vue des messages, les 50 messages précédant le premier affiché sont téléchargés du serveur et ajoutés à la vue. Pour plus de convivialité, la position de la vue sera automatiquement déplacée vers le dernier message affiché avant le téléchargement.  
+* Réduit le nombre de messages téléchargés lors du démarrage de l'application de 200 à 100 messages, réduisant la latence initiale.
+* Ajouté une boîte d'information des opérations en cours, pour les opérations longues. Pour le moment, seul un message de téléchargement sera affiché, indiquant la plage de messages traîtés.
+* Augmenté l'espace de remplissage autour du graphe de la vue des statistiques pour éviter le _clipping_ du graphe lors du survol (Ticket #29)
+* Ajouté des petites lumières de 1W derrière les icones d'en-tête pour égayer le survol.
+
+### Version 0.27<br>
+* Introduction de la page de statistiques (Ctrl-S).  Vous pouvez trier les entrées en cliquant sur l'en-tête de la table, et mouvoir le curseur au-dessus du graphe pour afficher les pourcentages de chaque usager.
+* Introduction du mode Octo (Ctrl-O)
+* Ajout du thème Graphite et quelques retouches cosmétiques mineures.
+
+### Version 0.26<br>
+* Ajouté un bouton pour changer la localisation. Si vous changez d'idée, Escape pour refermer sans modifier. Pour le moment, la localisation est appliquée mais pas sauvegardée.  Ceci sera fait quand le gestionnaire de cookies sera implanté. 
+* Ajouté raccourcis globaux pour localisation (CTRL-L) et déconnexion (CTRL-D)
+
+### Version 0.25<br>
+* Implantation de la déconnexion: le bouton mettra fin à la session localement et informera également le serveur que cette session n'est plus valide. L'application retournera à la boîte d'ouverture de session.
+* Implantation d'un indicateur de localisation: il est maintenant possible (mais optionel) d'indiquer l'endroit d'où on se connecte lors de l'ouverture de la session.  Si fournie, cette information sera présentée dans la barre de status des messages envoyés subséquemment. Il n'y a pour le moment pas de moyen de changer la localisation autrement qu'en se déconnectant/reconnectant mais c'est prévu.
+* Implantation de la sauvegarde optionnelle du nom d'usager et localisation dans la boîte d'ouverture de session. 
+* Support pour multiples @Nick en début de message.  Ils seront tous mis en gras et séparés par des virgules.  La fin du bloc de destinataires sera marquée par un >.
+* Ajout d'un paramètre dans les URLs des liens auto-générés pour les ouvrir dans une nouvelle fenêtre plutôt que la courante, ou nouvel onglet lorsque supporté. Le lien vers l'historique des changements bénéficiera aussi de ce changement (ticket #26, suggestion de François).
+
+### Version 0.24<br>
+* Timeout des sessions à 7 jours.
+* Click sur avatars dans la fenêtre des usagers actifs et dans les messages insère automatiquement @Nick dans la boîte de saisie de texte. Ceci remplace le "reply".
+* Élargi légèrement les tiles dans la fenêtre des usagers actifs pour que "Francois" puisse être affiché. Utiliser une fonte plus petite a été essayé mais ce n'était pas très élégant. 
+* Changé le mode d'opération du @Nick: si placé au début du message, il sera automatiquement mis en gras et suivi d'un > et le message sera affiché d'une couleur différente pour le destinataire.  Si placé au milieu du message, le @Nick apparaîtra tel quel mais la couleur sera quand même différente pour le destinataire.
+
+### Version 0.23<br>
+* Détection du destinataire d'un message particulier identifié par @Nick en début de message.  Le nick du destinataire sera affiché en gras et la boîte de message sera d'une couleur distinctive (pour le destinataire seulement).
+* Éliminé certains champs désuets de la barre d'info des messages.
+
+### Version 0.22<br>
+* Implantation d'une classe de gestion des usagers. Ceci permet une gestion plus efficace de la présence des usagers en offrant un comparatif avec l'intération précédente. La boîte des usagers présents n'est donc rafraîchie qu'au besoin plutôt qu'inconditionnellement, évitant des flickers désagréables.
+* Utilisation de la librairie jSoup pour filter le HTML entrant.  Seuls les tags de formattage seront acceptés, ce qui devrait être plus sécuritaire.
+* Ajout du numéro de version dans l'en-tête, qui est également un lien vers cette page d'historique
+* Ajout d'un parser de liens. Si un lien est inséré dans un message, il sera automatiquement remplacé vers un "lien" cliquable.
+* Ajout d'un parser de liens vers images. Si un lien vers un jpg, png ou gif est inséré dans un message, l'image correspondante sera automatiquement affichée. La taille verticale de l'image est présentement fixée à 200 pixels.
+
+### Version 0.21<br>
+* Ajout du shift-enter pour sauter une ligne dans la boîte de saisie de texte sans envoyer le message.  <br>
+* Ajout d'une détection de défilement manuel dans la boîte de messages, pour faciliter la lecture des messages plus anciens.  Si vous positionnez le curseur (scrollbar) ailleurs que complètement au bas, le défilement automatique est mis hors service même si de nouveaux messages arrivent: votre position demeurera inchangée. Pour remettre le défilement automatique en service, repositionnez le curseur complètement au bas de la fenêtre, sur le plus récent message.
