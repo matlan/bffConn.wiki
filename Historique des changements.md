@@ -1,6 +1,6 @@
 ### Version 0.52<br>
 * Retrait complet des sélections de style en fonction de la plateforme dans le code. Les styles sont maintenant dans des stylesheets distincts et chargés selon la plateforme détectée (desktop, mobile, iphone). Ceci a pour but de faciliter la maintenance mais ne devrait avoir aucune incidence sur le visuel pour les usagers. Cependant, comme il s'agit d'un changement à haut risque d'erreurs, il y en aura probablement: veuillez signaler toute anomalie spécifique à une plateforme.
-* Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui permet facilement des ajustements de taille. La taille sur mobile a donc été modifiée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
+* Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui facilite les ajustements de taille. La taille sur mobile a donc été modifiée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
 <br><br>**Modifications spécifique aux mobiles:**
 * Ajusté la taille de la boîte de saisie et de sa fonte de façon à afficher deux lignes de texte complètes (portrait et landscape)
 
