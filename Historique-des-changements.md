@@ -1,10 +1,15 @@
 ### Version 0.52<br>
 * Retrait complet des sélections de style en fonction de la plateforme dans le code. Les styles sont maintenant dans des stylesheets distincts et chargés selon la plateforme détectée (desktop, mobile, iphone). Ceci a pour but de faciliter la maintenance mais ne devrait avoir aucune incidence sur le visuel pour les usagers. Cependant, comme il s'agit d'un changement à haut risque d'erreurs, il y en aura probablement: veuillez signaler toute anomalie spécifique à une plateforme.
-* Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui facilite les ajustements de taille et permet un aspect plus compact. La taille sur mobile a donc été modifiée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.<br>
-![](http://srv.lanouette.ca/images/oldlogin.jpg) ![](http://srv.lanouette.ca/images/arrow.jpg) ![](http://srv.lanouette.ca/images/newlogin.jpg)
+* Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui facilite les ajustements de taille et permet un aspect plus compact. La taille sur mobile a donc été ajustée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
 
-<br><br>**Modifications spécifique aux mobiles:**
-* Ajusté la taille de la boîte de saisie et de sa fonte de façon à afficher deux lignes de texte complètes (portrait et landscape)
+<br>**Modifications spécifique aux mobiles:**<br>
+Les boutons destinés à la version desktop étant difficiles à manipuler sur mobile, de nouveaux menus ont été conçus. Changer la taille des boutons n'était pas viable car trop de changements de layout auraient été impliqués.
+* Ajout d'un menu pour sélectionner l'usager destinataire d'un message: appuyez sur n'importe laquelle des images correspondant aux usagers dans le haut de la page et le menu apparaîtra.
+* Ajout d'un menu de sélection de fonction générale: appuyez sur n'importe laquelle des images correspondant aux fonctions (localisation, stats, etc.) dans le haut de la page et le menu apparaîtra.
+* Ajout d'un dialogue de configuration de localisation: lors de la sélection de la fonction localisation dans le menu mentionné ci-haut, un dialogue en permettant la saisie apparaîtra. Il est possible d'annuler le changement, ou de le valider avec le bouton correspondant ou [ENTER].
+* Ajout d'un menu de fonctions spécifique aux messages. Appuyez sur un message (sauf sur l'avatar, qui conserve son ancienne fonction) et le menu apparaîtra, permettant d'étoiler, éditer et supprimer un message. Il est aussi possible d'y consulter le nombre d'étoiles attribuées, ainsi que les noms des donnateurs. Le message sera encâdré en rouge pour en confirmer la sélection, et son numéro de séquence sera affiché dans l'en-tête du menu. Il est possible de sélectionner un autre message sans fermer le menu: ce dernier sera supprimé automatiquement et un nouveau menu sera créé.
+* Ajusté la taille de la boîte de saisie et de sa fonte de façon à afficher deux lignes de texte complètes (portrait et landscape).
+* Ajouté la possibilité d'annuler une édition de message en appuyant sur l'avatar de la boîte de saisie (ESC n'étant pas rapidement disponible).
 
 ### Version 0.51<br>
 * Refonte des styles avec CSS-reset pour plus d'uniformité inter-plateformes.
