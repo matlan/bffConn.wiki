@@ -1,3 +1,13 @@
+### Version 0.53<br>
+* Corrigé les problèmes de layout de la vue des statistiques.
+* Ajouté un compteur de caractères à la boîte d'édition de messages.
+
+<br>**Modifications spécifique aux mobiles:**<br>
+* Ajusté les tailles des fontes, la largeur des colonnes, et la taille des icones de la vue des statistiques.
+* Ajouté un bouton "Fermer" au bas du dialogue des statistiques, car le X de l'en-tête est vraiment difficile à pogner sur mobile. Le event.cancel() ne marche pas bien, il est possible que le clickEvent soit propagé au DIV sous-jacent. Si ça ne vous dit rien, soyez heureux, des fois c'est mieux de ne pas être conscient...
+* Ajouté un nouveau menu facilitant l'accès aux fonctionnalités du message du jour. 
+* Remplacé l'icone d'effacement par une efface, ce qui permet de récupérer l'icone "fermer" pour cette fonction, et de faire disparaître le bouton temporaire des menus.
+
 ### Version 0.52<br>
 * Retrait complet des sélections de style en fonction de la plateforme dans le code. Les styles sont maintenant dans des stylesheets distincts et chargés selon la plateforme détectée (desktop, mobile, iphone). Ceci a pour but de faciliter la maintenance mais ne devrait avoir aucune incidence sur le visuel pour les usagers. Cependant, comme il s'agit d'un changement à haut risque d'erreurs, il y en aura probablement: veuillez signaler toute anomalie spécifique à une plateforme.
 * Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui facilite les ajustements de taille et permet un aspect plus compact. La taille sur mobile a donc été ajustée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
