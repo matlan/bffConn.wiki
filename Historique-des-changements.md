@@ -1,8 +1,25 @@
+### Version 0.54<br>
+* Refonte complète de certaines vues de façon à en éliminer toute composante smartgwt, ce qui permet d'éliminer définitivement cette librairie du yabe, diminuant de ce fait drastiquement la taille de l'application et donc le temps de chargement et de démarrage. Ceci est notable particulièrement sur mobile. Tant qu'à faire, les vues en question ont été migrées à UiBinder, ce qui facilite grandement la maintenance. Les différences cosmétiques devraient être mineures. Ceci concerne les vues suivantes:
+  * Fenêtre des usagers en ligne
+  * Fenêtre des messages système (tels que chargement des messages)
+  * Dialogue des statistiques
+  * Barre d'icones
+  * Vue principale (Root DockLayoutPanel)
+* Retouches cosmétiques, notamment réduction de la taille de la barre de status des messages par l'élimination de tous les paddings inutiles, ainsi que quelques ajustement d'alignement. 
+* Ajout d'une machine à états au démarrage pour régler les problèmes de synchronisation lors du chargement de l'info des usagers, de status et des messages initiaux. Ceci devrait augmenter la fiabilité du démarrage, en plus d'en accélérer l'exécution.
+* Amélioration du processus de chargement des nouveaux messages pour minimiser les délais.
+* Ajout d'un chargement forcé des nouveaux messages lorsque la fenêtre retrouve la visibilité, de façon à présenter instantanément tout message non lu à l'usager. Ceci est particulièrement utile sur mobile à cause du polling lent (voir ci-bas). 
+
+<br>**Modifications spécifiques aux mobiles:**<br>
+* Mise hors-focus forcée lors de la perte de visibilité de la fenêtre, dans le but de cacher le clavier virtuel et de ne l'afficher que si l'usager sélectionne explicitement la boîte de saisie.
+* Introduction d'un mode de polling lent: lorsque la fenêtre est à l'avant-plan, la présence de nouveaux messages sera vérifiée aux 2 secondes. Lorsque la visibilité est perdue, ce délai est augmenté à 10 secondes de façon à ménager l'utilisation de bande passante. 
+
+
 ### Version 0.53<br>
 * Corrigé les problèmes de layout de la vue des statistiques.
 * Ajouté un compteur de caractères à la boîte d'édition de messages.
 
-<br>**Modifications spécifique aux mobiles:**<br>
+<br>**Modifications spécifiques aux mobiles:**<br>
 * Ajusté les tailles des fontes, la largeur des colonnes, et la taille des icones de la vue des statistiques.
 * Ajouté un bouton "Fermer" au bas du dialogue des statistiques, car le X de l'en-tête est vraiment difficile à pogner sur mobile. Le event.cancel() ne marche pas bien, il est possible que le clickEvent soit propagé au DIV sous-jacent. Si ça ne vous dit rien, soyez heureux, des fois c'est mieux de ne pas être conscient...
 * Ajouté un nouveau menu facilitant l'accès aux fonctionnalités du message du jour. 
@@ -12,7 +29,7 @@
 * Retrait complet des sélections de style en fonction de la plateforme dans le code. Les styles sont maintenant dans des stylesheets distincts et chargés selon la plateforme détectée (desktop, mobile, iphone). Ceci a pour but de faciliter la maintenance mais ne devrait avoir aucune incidence sur le visuel pour les usagers. Cependant, comme il s'agit d'un changement à haut risque d'erreurs, il y en aura probablement: veuillez signaler toute anomalie spécifique à une plateforme.
 * Refonte complète du dialogue d'ouverture de session. Maintenant complètement GWT natif et CSS (exit smartgwt), ce qui facilite les ajustements de taille et permet un aspect plus compact. La taille sur mobile a donc été ajustée de façon à en rendre les éléments lisibles. La fonctionalité demeure la même.
 
-<br>**Modifications spécifique aux mobiles:**<br>
+<br>**Modifications spécifiques aux mobiles:**<br>
 Les boutons destinés à la version desktop étant difficiles à manipuler sur mobile, de nouveaux menus ont été conçus. Changer la taille des boutons n'était pas viable car trop de changements de layout auraient été impliqués.
 * Ajout d'un menu pour sélectionner l'usager destinataire d'un message: appuyez sur n'importe laquelle des images correspondant aux usagers dans le haut de la page et le menu apparaîtra.
 * Ajout d'un menu de sélection de fonction générale: appuyez sur n'importe laquelle des images correspondant aux fonctions (localisation, stats, etc.) dans le haut de la page et le menu apparaîtra.
@@ -29,9 +46,9 @@ Les boutons destinés à la version desktop étant difficiles à manipuler sur m
 * Fixé la taille des éléments de la barre d'icones nord pour éviter le débordement à droite dépendant du nombre d'usagers présents en mode compact sur desktop.
 * Éliminé le resizer de la boîte d'édition et ajusté le layout.
 * Retouches cosmétiques
-<br><br>**Modifications spécifique aux mobiles:**
+<br><br>**Modifications spécifiques aux mobiles:**
 * Retrait du nom dans l'info des messages pour économiser un peu plus d'espace horizontal.
-* Ajouts de styles spécifique au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
+* Ajouts de styles spécifiques au iPhone, qui pour une raison obscure refuse d'honorer certaines tailles de polices/icones:
   * Taille spécifique pour boîte d'édition
   * Taille spécifique pour icones des boîtes de messages (différents portrait / landscape)
   * Taille spécifique pour texte des boutons des boîtes de messages (différents portrait / landscape)
