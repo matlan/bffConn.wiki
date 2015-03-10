@@ -5,15 +5,16 @@
   * Dialogue des statistiques
   * Barre d'icones
   * Vue principale (Root DockLayoutPanel)
-* Retouches cosmétiques, notamment réduction de la taille de la barre de status des messages par l'élimination de tous les paddings inutiles, ainsi que quelques ajustement d'alignement. 
+* Retouches cosmétiques, notamment réduction de la taille de la barre de status des messages par l'élimination de tous les paddings non indispensables, ainsi que quelques ajustement d'alignement. 
 * Ajout d'une machine à états au démarrage pour régler les problèmes de synchronisation lors du chargement de l'info des usagers, de status et des messages initiaux. Ceci devrait augmenter la fiabilité du démarrage, en plus d'en accélérer l'exécution.
 * Amélioration du processus de chargement des nouveaux messages pour minimiser les délais.
 * Ajout d'un chargement forcé des nouveaux messages lorsque la fenêtre retrouve la visibilité, de façon à présenter instantanément tout message non lu à l'usager. Ceci est particulièrement utile sur mobile à cause du polling lent (voir ci-bas). 
 
+Développé sur Chrome et Firefox Linux X86_64. Testé (parfois minimalement) sur Chrome, Firefox et IE11 pour Windows, Chrome, Firefox et Safari pour OSX, Chrome pour Android et Chrome pour IOS.
+
 <br>**Modifications spécifiques aux mobiles:**<br>
 * Mise hors-focus forcée lors de la perte de visibilité de la fenêtre, dans le but de cacher le clavier virtuel et de ne l'afficher que si l'usager sélectionne explicitement la boîte de saisie.
 * Introduction d'un mode de polling lent: lorsque la fenêtre est à l'avant-plan, la présence de nouveaux messages sera vérifiée aux 2 secondes. Lorsque la visibilité est perdue, ce délai est augmenté à 10 secondes de façon à ménager l'utilisation de bande passante. 
-
 
 ### Version 0.53<br>
 * Corrigé les problèmes de layout de la vue des statistiques.
