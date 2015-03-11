@@ -1,4 +1,5 @@
 ### Version 0.54<br>
+* Migration du projet à GWT2.7
 * Refonte complète de certaines vues de façon à en éliminer toute composante smartgwt, ce qui permet d'éliminer définitivement cette librairie du yabe, diminuant de ce fait drastiquement la taille de l'application et donc le temps de chargement et de démarrage. Ceci est notable particulièrement sur mobile. Tant qu'à faire, les vues en question ont été migrées à UiBinder, ce qui facilite grandement la maintenance. Les différences cosmétiques devraient être mineures. Ceci concerne les vues suivantes:
   * Fenêtre des usagers en ligne
   * Fenêtre des messages système (tels que chargement des messages)
