@@ -1,4 +1,4 @@
-### Version 0.55<br>
+### Version 0.55 (15/03/2015)<br>
 * Les URL des avatars des usagers seront maintenant construits en utilisant l'adresse courante de l'application comme préfixe, de façon à aligner le protocole des images (http / https) avec celui de l'application et éviter les warnings de contenu mixte des browsers. À noter cependant que si un lien vers une image non-secure est posté par un usager, les warnings seront tout de même produits. 
 * Ajout d'une fonctionnalité de saut vers un message spécifique, fonctionnant comme suit:
   * Cliquez l'octo ou CTRL-O et une boîte de saisie apparaîtra. Saisissez le numéro du message désiré, et l'octo utilisera un de ses tentacules pour tirer la vue des messages vers le numéro de séquence demandé (ESC pour annuler).
@@ -18,7 +18,7 @@ Notifications sonores multiples hors visibilité. Un timbre sera produit lors de
 ![](http://srv.lanouette.ca/images/speaker_red32.png)
 Notifications sonores multiples. Un timbre sera produit lors de l'arrivée de chaque nouveau message (sauf les vôtres) peu importe la visibilité.
 
-### Version 0.54<br>
+### Version 0.54 (08/03/2015)<br>
 * Migration du projet à GWT2.7
 * Refonte complète de certaines vues de façon à en éliminer toute composante smartgwt, ce qui permet d'éliminer définitivement cette librairie du yabe, diminuant de ce fait drastiquement la taille de l'application et donc le temps de chargement et de démarrage. Ceci est notable particulièrement sur mobile. Tant qu'à faire, les vues en question ont été migrées à UiBinder, ce qui facilite grandement la maintenance. Les différences cosmétiques devraient être mineures. Ceci concerne les vues suivantes:
   * Fenêtre des usagers en ligne
