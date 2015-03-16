@@ -1,3 +1,23 @@
+### Version 0.55<br>
+* Les URL des avatars des usagers seront maintenant construits en utilisant l'adresse courante de l'application comme préfixe, de façon à aligner le protocole des images (http / https) avec celui de l'application et éviter les warnings de contenu mixte des browsers. À noter cependant que si un lien vers une image non-secure est posté par un usager, les warnings seront tout de même produits. 
+* Ajout d'une fonctionnalité de saut vers un message spécifique, fonctionnant comme suit:
+  * Cliquez l'octo ou CTRL-O et une boîte de saisie apparaîtra. Saisissez le numéro du message désiré, et l'octo utilisera un de ses tentacules pour tirer la vue des messages vers le numéro de séquence demandé (ESC pour annuler).
+  * Si le message requis est déjà en mémoire, le saut sera immédiat. S'il est inférieur au plus vieux numéro de séquence disponible en mémoire, il sera chargé (ainsi que les 10 messages le précédant pour fournir un contexte) et sera ensuite mis en vue.
+  * Le saut maximal vers le passé est de 2000 messages sur desktop, 500 sur mobile.
+  * Si le message requis est plus récent que le dernier message disponible, la vue retournera au plus récent message.
+  * Si le message requis n'est plus disponible car effacé, le premier message subséquent disponible sera sélectionné. 
+  * Le message demandé sera mis en surbrillance (encadré rouge) pour en faciliter le repérage. Normalement, il sera placé au haut de la vue, mais il est possible que des éléments affichés en différé (tels des images) dans les messages précédents poussent le message requis vers le bas. Cliquez dans la boîte de saisie pour désélectionner le message.
+  * Il est possible d'inclure un lien-saut dans un message, qui provoquera un renvoi automatique au message spécifié. Précédez simplement le numéro de séquence d'un # tel que #12345.
+* Ajout d'une fonctionnalité de notification audio d'arrivée de nouveaux messages. Cette fonction est désactivée par défaut. Lorsque mise en service, 3 modes d'opération sont disponibles. Cliquez à répétition sur l'icone de notification pour passer d'un mode à l'autre:<br>
+![](http://srv.lanouette.ca/images/speaker_gray32.png) 
+Aucune notification sonore (défaut).<br>
+![](http://srv.lanouette.ca/images/speaker_blue32.png)
+Notification sonore unique hors visibilité. Un timbre sera produit lors de l'arrivée du premier nouveau message après le passage de l'application au mode invisible (tab non sélectionné). Les messages subséquents ne produiront pas de notification.<br>
+![](http://srv.lanouette.ca/images/speaker_green32.png)
+Notifications sonores multiples hors visibilité. Un timbre sera produit lors de l'arrivée de chaque nouveau message après le passage de l'application au mode invisible. L'arrivée de messages en mode visible ne produira pas de notification.<br>
+![](http://srv.lanouette.ca/images/speaker_red32.png)
+Notifications sonores multiples. Un timbre sera produit lors de l'arrivée de chaque nouveau message peu importe la visibilité.
+
 ### Version 0.54<br>
 * Migration du projet à GWT2.7
 * Refonte complète de certaines vues de façon à en éliminer toute composante smartgwt, ce qui permet d'éliminer définitivement cette librairie du yabe, diminuant de ce fait drastiquement la taille de l'application et donc le temps de chargement et de démarrage. Ceci est notable particulièrement sur mobile. Tant qu'à faire, les vues en question ont été migrées à UiBinder, ce qui facilite grandement la maintenance. Les différences cosmétiques devraient être mineures. Ceci concerne les vues suivantes:
