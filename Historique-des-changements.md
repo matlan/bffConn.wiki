@@ -16,7 +16,7 @@ Notification sonore unique hors visibilité. Un timbre sera produit lors de l'ar
 ![](http://srv.lanouette.ca/images/speaker_green32.png)
 Notifications sonores multiples hors visibilité. Un timbre sera produit lors de l'arrivée de chaque nouveau message après le passage de l'application au mode invisible. L'arrivée de messages en mode visible ne produira pas de notification.<br>
 ![](http://srv.lanouette.ca/images/speaker_red32.png)
-Notifications sonores multiples. Un timbre sera produit lors de l'arrivée de chaque nouveau message peu importe la visibilité.
+Notifications sonores multiples. Un timbre sera produit lors de l'arrivée de chaque nouveau message (sauf les vôtres) peu importe la visibilité.
 
 ### Version 0.54<br>
 * Migration du projet à GWT2.7
