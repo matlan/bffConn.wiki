@@ -1,3 +1,18 @@
+### Version 0.56
+24/03/2015<br>
+* Ajout d'une fonction de conversion des URL en aperçu avec titre et vignette. Lors de l'inclusion d'un lien vers un site externe dans un message, les tags Open Graph seront téléchargés et le message reformaté pour présenter ces données de façon plus esthétique. Points à noter:
+  * Bien que l'usage en soit assez généralisé, tous les sites ne fournissent pas les tags Open Graph. Si ceux-ci s'avèrent indisponibles, le lien sera présenté tel qu'antérieurement (URL cliquable).
+  * Certains sites ne présenteront que le titre de l'article, sans fournir de vignette. Dans ce cas, le titre sera tout de même reformaté mais aucune image n'y sera attachée.
+  * Il est possible d'inclure un ou plusieurs liens dans un même message, ils seront tous reformatés successivement.
+  * Il n'est pas nécessaire d'insérer manuellement des sauts de page avant et après les liens, ceux-ci seront insérés automatiquement. 
+  * Comme le téléchargement des données Open Graph et celui de la vignette peuvent prendre un certain temps, il est possible que des sauts de position surviennent après quelques secondes, surtout avec une grande quantité de liens.
+  * Seul le contenu visuel du message est altéré, les liens originaux sont préservés et visibles lors de l'édition du message. 
+
+* Modification de la détection des liens-saut. Un regex sera maintenant utilisé pour détecter les liens dans le texte, en ignorant les caractères non numériques juxtaposés aux chiffres. Un lien tel que #1234. ou #1234abc sera donc adéquatement détecté, et les caractères n'en faisant pas partie en seront exclus (mais tout de même conservés dans le texte). À noter que le symbole # doit toujours être précédé d'un espace ou encore situé en début de message.
+
+<br>**Modifications spécifiques aux mobiles:**<br>
+* Correction d'un problème avec le menu de gestion des messages. Dans certains cas, il était possible que les fonctions éditer et effacer soient inactives même pour l'auteur du message.
+
 ### Version 0.55
 15/03/2015<br>
 * Les URL des avatars des usagers seront maintenant construits en utilisant l'adresse courante de l'application comme préfixe, de façon à aligner le protocole des images (http / https) avec celui de l'application et éviter les warnings de contenu mixte des browsers. À noter cependant que si un lien vers une image non-secure est posté par un usager, les warnings seront tout de même produits. 
