@@ -1,3 +1,8 @@
+### Version 0.57
+01/11/2015<br>
+* Refonte de l'en-tête sur version mobile pour éliminer les boutons de la version desktop et les remplacer par un menu spécifique. La taille des avatars a également été augmentée. 
+* Introduction du mode d'affichage _Enhanced Mobile Platform Stylesheet_, qui augmente la taille des polices de caractères de la vue principale pour en faciliter la lecture aux personnes atteintes d'une diminution des capacités visuelles. Le mode d'affichage sélectionné est sauvegardé dans un cookie et sera préservé.
+
 ### Version 0.56
 24/03/2015<br>
 * Ajout d'une fonction de conversion des URL en aperçu avec titre et vignette. Lors de l'inclusion d'un lien vers un site externe dans un message, les tags Open Graph seront téléchargés et le message reformaté pour présenter ces données de façon plus esthétique. Points à noter:
