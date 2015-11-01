@@ -1,7 +1,7 @@
 ### Version 0.57
 01/11/2015<br>
 * Refonte de l'en-tête sur version mobile pour éliminer les boutons de la version desktop et les remplacer par un menu spécifique. La taille des avatars a également été augmentée. 
-* Introduction du mode d'affichage _Enhanced Mobile Platform Stylesheet_, qui augmente la taille des polices de caractères de la vue principale pour en faciliter la lecture aux personnes atteintes d'une diminution des capacités visuelles. Le mode d'affichage sélectionné est sauvegardé dans un cookie et sera préservé.
+* Introduction du mode d'affichage _Enhanced Mobile Platform Stylesheet_, qui augmente la taille des polices de caractères de la vue principale pour en faciliter la lecture aux personnes atteintes d'une diminution des capacités visuelles. Le mode d'affichage sélectionné est sauvegardé dans un cookie et sera préservé. Le mode est sélectionné à l'aide de l'option ![](http://srv.lanouette.ca/images/fs.png) du menu. L'étiquette juxtaposée à l'icone ci-mentionnée indique le mode en cours d'utilisation.
 
 ### Version 0.56
 24/03/2015<br>
