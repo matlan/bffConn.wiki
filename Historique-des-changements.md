@@ -1,3 +1,9 @@
+### Version 0.58
+02/11/2015<br>
+* Retrait du menu des avatars sur mobile: les icones de l'en-tête élargies permettent maintenant le clic direct à l'instar de la version desktop.
+* Retrait de l'item "Fermer" du menu d'options sur mobile. Comme le bouton d'ouverture du menu en permet aussi la fermeture, cet item était devenu redondant.
+* Retouches cosmétiques mineures.
+
 ### Version 0.57
 01/11/2015<br>
 * Refonte de l'en-tête sur version mobile pour éliminer les boutons de la version desktop et les remplacer par un menu spécifique. La taille des avatars a également été augmentée. 
