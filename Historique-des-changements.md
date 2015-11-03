@@ -2,6 +2,9 @@
 02/11/2015<br>
 * Retrait du menu des avatars sur mobile: les icones de l'en-tête élargies permettent maintenant le clic direct à l'instar de la version desktop.
 * Retrait de l'item "Fermer" du menu d'options sur mobile. Comme le bouton d'ouverture du menu en permet aussi la fermeture, cet item était devenu redondant.
+* Ajout du numéro de version dans le menu mobile.
+* Ajout de la localisation en sous-titre dans le menu mobile et correction d'un bug empêchant la sauvegarde de la localisation dans la structure locale.
+* Ajout du mode d'affichage courant en sous-titre dans le menu mobile pour uniformiser. Retrait de la fermeture automatique du menu pour cette fonction.
 * Retouches cosmétiques mineures.
 
 ### Version 0.57
