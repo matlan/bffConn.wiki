@@ -1,7 +1,7 @@
 ### Version 0.59
 24/11/2015<br>
 **Attention**: ce release a été effectué prématurément suite à des pressions extérieures, la qualité n'est pas garantie.
-* Retrait du décodage des URL rendu désuet lors de l'édition des messages existants, qui créait un problème lorsque le message édité contenait le symbole %.
+* Retrait du décodage des URL rendu désuet lors de l'édition des messages existants, qui empêchait le fonctionnement lorsque le message édité contenait le symbole %.
 * Ajout d'une vérification suite à l'édition d'un message existant pour vérifier si le texte a changé. Si tel n'est pas le cas, le texte de la boîte de message correspondante ne sera pas rafraîchi, ce qui évitera des réinitialisations inutiles des vidéos youtube embedded et des OG tags déjà résolus.
 
 ### Version 0.58
