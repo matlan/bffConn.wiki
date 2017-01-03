@@ -1,3 +1,7 @@
+### Version 0.60
+03/01/2017<br>
+* Mise à jour de la version du SQL connector et ajustement des paramètres de façon à supporter l'encodage UTF-8 à 4 bytes, ce qui permet l'utilisation des emojis unicode.
+
 ### Version 0.59
 24/11/2015<br>
 **Attention**: ce release a été effectué prématurément suite à des pressions extérieures, la qualité n'est pas garantie.
